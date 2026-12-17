@@ -1,0 +1,17 @@
+# Starting point, not a lock file. The original repo used cell2location's pre-1.0 scvi API
+# (scvi.data.setup_anndata, use_gpu=True); these scripts use the current API
+# (Model.setup_anndata, device chosen automatically). Install a GPU build of torch for steps 01-02.
+name: nsclc-spatial
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.10
+  - pip
+  - r-base=4.3
+  - r-tidyverse
+  - r-pheatmap
+  - pip:
+      - cell2location==0.1.4     # pulls a compatible scvi-tools / pyro / torch
+      - scanpy>=1.9,<1.11        # sc.read_visium is deprecated (moved to squidpy) in 1.11+
+      - scikit-learn
+      - statsmodels
+      - seaborn
