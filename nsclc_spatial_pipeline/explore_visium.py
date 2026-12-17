@@ -11,6 +11,9 @@ Writes to results/explore/:
   section_qc.csv           spots, median UMIs/genes, % spots under the 800-UMI cut-off, per section
 """
 import argparse
+import warnings
+
+warnings.filterwarnings("ignore", message="Variable names are not unique")
 
 import matplotlib
 matplotlib.use("Agg")
@@ -43,9 +46,7 @@ def overview(sheet, samples, out):
             for ax in axes.ravel():
                 ax.axis("off")
             for ax, s in zip(axes.ravel(), ids):
-                img = next(iter(sc.read_visium(C.VISIUM_DIR / s, count_file="filtered_feature_bc_matrix.h5")
-                                .uns["spatial"].values()))["images"]["lowres"]
-                ax.imshow(img)
+                ax.imshow(plt.imread(C.VISIUM_DIR / s / "spatial" / "tissue_lowres_image.png"))
                 row = sheet.set_index("sample").loc[s]
                 ax.set_title(f"{s}  ({row['Patient_number']}, {row['Label']})", fontsize=10)
             fig.suptitle(env, fontsize=16)
