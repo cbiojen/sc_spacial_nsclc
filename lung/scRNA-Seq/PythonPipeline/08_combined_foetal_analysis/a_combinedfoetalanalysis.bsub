@@ -1,0 +1,17 @@
+#!/bin/bash
+
+#BSUB -J CombinedAnalysis-lung
+#BSUB -o logerr/CombinedAnalysis.o%J
+#BSUB -e logerr/CombinedAnalysis.e%J
+#BSUB -q yesterday
+#BSUB -M 150000
+#BSUB -R "select[avx512 && avx512vnni && mem>150000] rusage[mem=150000]"
+
+set -e
+
+# Foetal dataset: data downloaded from https://cellxgene.cziscience.com/collections/2d2e2acd-dade-489f-a2da-6c11aa654028
+mkdir -p ../../../results/scRNA-seq/combined_foetal_analysis_TandB/figures
+mkdir ../../../results/scRNA-seq/combined_foetal_analysis_TandB/results
+curl -o ../../../results/scRNA-seq/combined_foetal_analysis_TandB/local.h5ad "https://datasets.cellxgene.cziscience.com/0b891954-57d3-414a-8146-0a54120fbc8d.h5ad"
+/lustre/scratch126/casm/team-cvejic/haoliang/software/JupyterEnv/pegasus-ddqc/bin/python a1_combine.py
+/lustre/scratch126/casm/team-cvejic/haoliang/software/JupyterEnv/pegasus-ddqc/bin/python a2_pegasus-analysis.py

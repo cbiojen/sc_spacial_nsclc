@@ -1,0 +1,13 @@
+#!/bin/bash
+
+#BSUB -J dotplot
+#BSUB -o logerr/dotplot.o%J
+#BSUB -e logerr/dotplot.e%J
+#BSUB -q yesterday
+#BSUB -M 200000
+#BSUB -R "select[mem>200000] rusage[mem=200000]"
+
+set -e
+
+/lustre/scratch126/casm/team-cvejic/haoliang/miniconda3/envs/scanpy-lung/bin/python a1_plotdots_sharedLR.py
+/lustre/scratch126/casm/team-cvejic/haoliang/miniconda3/envs/scanpy-lung/bin/python a2_plotdots_LR.py

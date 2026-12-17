@@ -1,0 +1,12 @@
+#!/bin/bash
+
+#BSUB -J spatialQC-lung
+#BSUB -o logerr/spatialQC.o%J 
+#BSUB -e logerr/spatialQC.e%J
+#BSUB -q normal
+#BSUB -M 200000
+#BSUB -R "select[avx512 && avx512vnni && mem>200000] rusage[mem=200000]"
+
+set -e 
+
+/lustre/scratch126/casm/team-cvejic/haoliang/miniconda3/envs/scanpy-lung/bin/python a1_spatial_qc.py

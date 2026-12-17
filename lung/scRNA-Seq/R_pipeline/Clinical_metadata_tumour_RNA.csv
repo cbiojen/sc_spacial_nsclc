@@ -1,0 +1,25 @@
+Patient,Patient ID,Sex,Female,Male,Age,Cancer type,Cancer broad,LUSC,LUAD,Stage,Broad stage,T1,T2,T3,T4,Smoking history,Smoker,Location
+Patient 1,TB18.0655,Female,1,0,73,Presumed NSCLC,LC,0,0,"T2b, N1, M0",T2,0,1,0,0,ex,1,Right middle lobe
+Patient 2,TB19.0598,Female,1,0,82,Squamous cell carcinoma,LUSC,1,0,T2a N1 M0,T2,0,1,0,0,ex,1,Right lower lobe
+Patient 3,TB19.0635,Female,1,0,77,Squamous cancer,LUSC,1,0,T4 N1 M0,T4,0,0,0,1,ex,1,Left lower lobe
+Patient 4,TB19.0613,Male,0,1,69,Squamous dysplasia,LUSC,1,0,NA,NA,0,0,0,0,ex,1,Left lower lobe
+Patient 5,TB19.0753,Female,1,0,72,Adenocarcinoma,LUAD,0,1,T2b N1 M0,T2,0,1,0,0,no,0, Left upper lobe
+Patient 6,TB20.0090,Female,1,0,69,Adenocarcinoma,LUAD,0,1,T1c N0 M0,T1,1,0,0,0,current,1,Right upper lobe
+Patient 7,TB20.0120,Male,0,1,58,Adenocarcinoma,LUAD,0,1,T1c N0 M0,T1,1,0,0,0,no,0,Right upper lobe
+Patient 8,TB19.0648,Male,0,1,75,Squamous cell carcinoma,LUSC,1,0,T2b N1 M0,T2,0,1,0,0,ex,1,Left upper lobe
+Patient 9,TB20.0225,Male,0,1,79,TTF1+ Adenocarcinoma,LUAD,0,1,T2b N0/1,T2,0,1,0,0,ex,1,Right upper lobe
+Patient 10,TB20.0240,Female,1,0,72,TTF1+ Adenocarcinoma,LUAD,0,1,T3 N0 M0,T3,0,0,1,0,no,0,Left upper lobe
+Patient 11,TB20.0273,Male,0,1,81,Squamous cell carcinoma,LUSC,1,0,T2b N0 M0,T3,0,0,1,0,ex,1,Right lower lobe
+Patient 12,TB20.0288,Female,1,0,63,NA,LC,0,0,T1c N0 M0,T1,1,0,0,0,ex,1,Right lower lobe
+Patient 13,TB20.0296,Female,1,0,59,Adenocarcinoma,LUAD,0,1,T1b N0 M0,T1,1,0,0,0,ex,1,Right lower lobe
+Patient 14,TB20.0312,Male,0,1,81,Adenocarcinoma,LUAD,0,1,T4 N0 M0,T4,0,0,0,1,ex; exposed to asbestos,1,Right lower lobe
+Patient 15,TB20.0338,Female,1,0,73,Mucinouse adenocarcinoma,LUAD,0,1,T3N0M0,T3,0,0,1,0,current,1,Right lower lobe
+Patient 16,TB20.0327,Female,1,0,87,Adenocarcinoma,LUAD,0,1,T2bN0Mo,T2,0,1,0,0,current,1,Right upper lobe
+Patient 17,TB20.0409,Male,0,1,65,Presumed Lung cancer,LC,0,0,T2aN0Mo,T2,0,1,0,0,ex,1,Right lower lobe with possible extension into right middle lobe
+Patient 18,TB21.0006,Male,0,1,77,Squamous cell carcinoma,LUSC,1,0,T2a N1 M0,T2,0,1,0,0,current,1,Left upper lobe
+Patient 19,TB21.0008,Male,0,1,78,Squamous carcinoma,LUSC,1,0,T3M0No,T3,0,0,1,0,ex,1,NA
+Patient 20,TB21.0012,Male,0,1,72,Squamous cell carcinoma,LUSC,1,0,T4N2M0,T4,0,0,0,1,current,1,Upper left lobe
+Patient 21,TB21.0026,Male,0,1,68,Adenocarcinoma,LUAD,0,1,T1cN0Mo,T1,1,0,0,0,ex,1,Right upper lobe
+Patient 22,TB21.0063,Male,0,1,86,TTF1+ Adenocarcinoma,LUAD,0,1,T3N0M0,T3,0,0,1,0,ex,1,Right upper lobe
+Patient 23,TB21.0086,Female,1,0,67,lung cancer,LC,0,0,T4N0,T4,0,0,0,1,ex,1,Right upper lobe
+Patient 24,TB21.0106,Female,1,0,52,Adenocarcinoma,LUAD,0,1,T3N0M0,T3,0,0,1,0,ex,1,Right upper lobe

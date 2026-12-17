@@ -1,0 +1,12 @@
+#!/bin/bash
+
+#BSUB -J selectHVGs
+#BSUB -o logerr/selectHVGs.o%J 
+#BSUB -e logerr/selectHVGs.e%J
+#BSUB -q yesterday
+#BSUB -M 450000
+#BSUB -R "select[mem>450000] rusage[mem=450000]"
+
+set -e 
+
+/lustre/scratch126/casm/team-cvejic/haoliang/miniconda3/envs/scanpy-lung/bin/python a1_select_HVGs.py

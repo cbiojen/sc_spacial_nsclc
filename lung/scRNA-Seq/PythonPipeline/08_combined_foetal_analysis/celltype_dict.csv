@@ -1,0 +1,49 @@
+old_name,new_name
+foetal:APOE+ MΦ2,foetal:Mac
+foetal:APOE+ MΦ1,foetal:Mac
+tumour:Anti-inflammatory macrophages,tumour:AIM
+tumour:Anti-inflammatory alveolar macrophages,tumour:AM
+tumour:STAB1+ anti-inflammatory macrophages,tumour:STAB1_Mac
+tumour:mo-DC2,tumour:DCs
+foetal:S100A12-hi cla. mono.,foetal:monocytes
+foetal:Neutrophil,foetal:granulocytes
+tumour:Pro-inflammatory macrophages,tumour:monocytes
+foetal:Non-cla. mono.,foetal:monocytes
+foetal:DC3,foetal:DCs
+foetal:Myelocyte-like,foetal:HSPCs
+foetal:HSC,foetal:HSPCs
+foetal:CMP,foetal:HSPCs
+foetal:GMP,foetal:HSPCs
+foetal:Eosinophil,foetal:granulocytes
+foetal:Basophil,foetal:granulocytes
+foetal:Promyelocyte-like,foetal:HSPCs
+foetal:MEP,foetal:HSPCs
+foetal:aDC 2,foetal:DCs
+foetal:aDC 1,foetal:DCs
+foetal:CXCL9+ MΦ,foetal:Mac
+tumour:Cycling anti-inflammatory macrophages,tumour:AIM
+foetal:Cycling DC,foetal:DCs
+foetal:Promonocyte-like,foetal:HSPCs
+foetal:Platelet,foetal:HSPCs
+foetal:Megakaryocyte,foetal:HSPCs
+tumour:Immature myeloid cells,tumour:immature
+foetal:HSC/ELP,foetal:HSPCs
+foetal:pre-pDC/DC5,foetal:HSPCs
+foetal:pDC,foetal:DCs
+foetal:DC2,foetal:DCs
+foetal:DC1,foetal:DCs
+foetal:SPP1+ MΦ,foetal:SPP1_Mac
+foetal:CX3CR1+ MΦ,foetal:Mac
+foetal:S100A12-lo cla. mono.,foetal:monocytes
+tumour:cDC2,tumour:DCs
+tumour:pDCs,tumour:DCs
+background:Anti-inflammatory alveolar macrophages,background:AM
+background:Pro-inflammatory macrophages,background:monocytes
+background:Immature myeloid cells,background:immature
+background:cDC2,background:DCs
+background:Anti-inflammatory macrophages,background:AIM
+background:mo-DC2,background:DCs
+background:pDCs,background:DCs
+background:Cycling anti-inflammatory alveolar macrophages,background:AM
+background:Cycling cDC2,background:DCs
+background:Cycling mo-DC2,background:DCs

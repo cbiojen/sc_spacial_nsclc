@@ -1,0 +1,17 @@
+#!/bin/bash
+
+#BSUB -J trajectory-lung
+#BSUB -o logerr/trajectory.o%J 
+#BSUB -e logerr/trajectory.e%J
+#BSUB -q long 
+#BSUB -M 100000
+#BSUB -R "select[avx512 && avx512vnni && mem>100000] rusage[mem=100000]"
+
+set -e 
+
+BINDING="-B /lustre:/lustre -B $PWD:/sif_pwd/"
+SIMG="/lustre/scratch126/casm/team-cvejic/haoliang/software/scanpy-pegasus-lung.sif"
+
+singularity exec $BINDING $SIMG /opt/conda/bin/python3 /sif_pwd/a1_compute_paga.py
+singularity exec $BINDING $SIMG /opt/conda/bin/python3 /sif_pwd/a2_compute_fle.py
+/lustre/scratch126/casm/team-cvejic/haoliang/miniconda3/envs/trajectory/bin/python a3_plot_pagafle.py

@@ -1,0 +1,12 @@
+#!/bin/bash
+
+#BSUB -J a_calcAbd-NSCLC
+#BSUB -o logerr/a_calcAbd.o%J
+#BSUB -e logerr/a_calcAbd.e%J
+#BSUB -q yesterday
+#BSUB -M 200000
+#BSUB -R "select[mem>200000] rusage[mem=200000]"
+
+set -e
+
+/lustre/scratch119/casm/team-cvejic/haoliang/miniconda3/envs/minimal/bin/python calculate_abundances.py

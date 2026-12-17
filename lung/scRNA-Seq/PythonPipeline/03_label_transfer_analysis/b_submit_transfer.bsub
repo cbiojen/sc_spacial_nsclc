@@ -1,0 +1,20 @@
+#!/bin/bash
+
+#BSUB -J b_transfer
+#BSUB -o logerr/transfer.o%J 
+#BSUB -e logerr/transfer.e%J
+#BSUB -q gpu-huge
+#BSUB -M 120000
+#BSUB -R "select[mem>120000] rusage[mem=120000]"
+#BSUB -gpu "num=2:mode=shared"
+
+set -e 
+
+/lustre/scratch126/casm/team-cvejic/haoliang/miniconda3/envs/scarches/bin/python b1_label_transfer_immune.all.py
+
+CTYPE_GRP=("Anti-inflammatory Mac" "B cells" "T cells" "DCs" "NK cells" "Mast cells" "Immature cells")
+for i in $(seq 0 6):
+do
+    echo "======> ${CTYPE_GRP[$i]}"
+    /lustre/scratch126/casm/team-cvejic/haoliang/miniconda3/envs/scarches/bin/python b2_label_transfer_immune.bygrp.py "${CTYPE_GRP[$i]}"
+done
